@@ -1,0 +1,6 @@
+version: 1
+environment:
+  packages: [uv, python-3.12, git, bash]
+  vars:
+    PYTHONPATH: src
+    USERNAME: ci
