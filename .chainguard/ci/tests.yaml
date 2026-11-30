@@ -1,0 +1,5 @@
+version: 1
+checks:
+  tests:
+    steps:
+      - script: uv run pytest tests/common/test_common_pipeline.py tests/inference/test_model_predict.py
